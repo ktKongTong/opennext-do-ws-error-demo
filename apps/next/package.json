@@ -16,7 +16,7 @@
 		"next": "15.2.5",
 		"react": "^19.0.0",
 		"react-dom": "^19.0.0",
-        "hono": "4.7.6"
+        "hono": "4.11.4"
 	},
 	"devDependencies": {
 
