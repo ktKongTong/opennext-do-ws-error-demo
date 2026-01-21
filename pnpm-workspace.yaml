@@ -2,5 +2,5 @@ packages:
   - 'apps/**/*'
   - 'packages/**/*'
 catalog:
-  wrangler: ^4.10.0
+  wrangler: ^4.59.1
   "@cloudflare/workers-types": ^4.20250327.0
